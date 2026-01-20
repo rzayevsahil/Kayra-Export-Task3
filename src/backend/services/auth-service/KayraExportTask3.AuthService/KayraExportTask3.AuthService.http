@@ -1,0 +1,6 @@
+@KayraExportTask3.AuthService_HostAddress = http://localhost:5196
+
+GET {{KayraExportTask3.AuthService_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
